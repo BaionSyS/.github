@@ -37,3 +37,5 @@ open: the business charges for responsibility, not control.
 ## Contact
 
 Steven A. Mullins Jr., Founder / Managing Member — [steven.mullinsjr@baion.dev](mailto:steven.mullinsjr@baion.dev). Company contact and registration: [baion.dev/entity](https://baion.dev/entity).
+
+© BAION Systems LLC. This profile text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

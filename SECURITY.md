@@ -32,3 +32,5 @@ founder-operated organization; triage is done by the maintainer directly.
   external review are credited unless you prefer otherwise.
 - No legal action against good-faith research that respects user data and
   service availability.
+
+© BAION Systems LLC. This security policy text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

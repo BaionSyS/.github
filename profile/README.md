@@ -26,8 +26,10 @@ benchmark result or a finished benchmark integration.
 
 The underlying mechanisms are described across U.S. Provisional Patent
 Applications #64/042,046 (filed April 17, 2026), #64/143,042 (filed August 28,
-2026), and #64/145,679 (filed September 1, 2026). These are provisional
-applications; no patent grant is asserted. The engine source and full internal
+2026), #64/145,679 (filed September 1, 2026), and #64/174,601 (filed October
+12, 2026). These are provisional applications; no patent grant is asserted.
+[baion.dev/evidence](https://baion.dev/evidence) is the canonical source of
+current filings and federal disclosures. The engine source and full internal
 harness remain unreleased pending counsel review. BAION's long-run model is
 open: the business charges for responsibility, not control.
 

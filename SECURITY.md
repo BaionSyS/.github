@@ -11,7 +11,7 @@ Please **do not** open a public issue for a suspected vulnerability.
 
 1. **Preferred:** use GitHub private vulnerability reporting — the
    **Security → Report a vulnerability** tab on the affected repository.
-   It is enabled on all BaionSyS repositories.
+   Use GitHub’s ‘Report a vulnerability’ when available. You can also use the company security email below.
 2. **Email:** steven.mullinsjr@baion.dev with subject line
    `SECURITY: <repository>`.
 
